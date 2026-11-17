@@ -10,6 +10,17 @@ I'm currently developing my skills in data analysis, visualization, and applied 
 - Natural language processing and LLMs
 - Ethical and responsible data science
 
+## Portfolio Update 3: Interactive Machine Learning App 
+- For this update, I created an interactive machine learning application using Python and Streamlit.Users can upload a CSV dataset or select a sample dataset, choose a target variable, train a Decision Tree model, adjust hyperparameters, and evaluate the model using performance metrics and visualizations.
+
+- **MLStreamlitApp Project Folder**: https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/MLStreamlitApp
+- **Live Streamlit App**: https://tran-data-science-portfolio-af9wyjpd5sg2ngj4gypecp.streamlit.app
+
+## Previous Portfolio Updates
+- **Portfolio Update 1**: https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/basic_streamlit_app
+- **Portfolio Update 2**: https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/TidyData-Project
+  
+
 ## Technical Skills
 **Programming**: Python, Java. 
 **Data & Analytics**: RStudio, Microsoft Excel. 
