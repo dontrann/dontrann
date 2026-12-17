@@ -13,7 +13,7 @@ I'm a student at the University of Notre Dame majoring in Global Affairs, with m
 | [Supervised ML Explorer](https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/MLStreamlitApp) | Classification and regression using decision trees |
 | [Unsupervised ML Explorer](https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/MLUnsupervisedApp) | K-means, hierarchical clustering, PCA, and interactive model diagnostics |
 
-[Live supervised app](https://tran-data-science-portfolio-af9wyjpd5sg2ngj4gypecp.streamlit.app) · Final app: `REPLACE_WITH_FINAL_STREAMLIT_URL`
+[Live Supervised ML App](https://tran-data-science-portfolio-af9wyjpd5sg2ngj4gypecp.streamlit.app) | [Live Unsupervised ML App](https://tran-data-science-portfolio-h5ylaxdgcqjvqd9fj5vf8q.streamlit.app/)
 
 ## Skills and Interests
 
