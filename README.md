@@ -1,50 +1,27 @@
-## Introduction
-I'm Don, a student at the University of Notre Dame, majoring in Global Affairs, with minors in Marketing and Data Science. I'm interested in the intersection of data, business, technology, and global issues, particularly how data-driven insights can help organizations make better decisions and create meaningful impact.
-  
-I'm currently developing my skills in data analysis, visualization, and applied data science while using GitHub to document my projects, coursework, and continued learning.
+# Hi, I'm Don Tran
 
-## Current Projects/Topics
-- Exploratory data analysis and visualization
-- Machine learning and predictive modeling
-- Interactive applications with Streamlit
-- Natural language processing and LLMs
-- Ethical and responsible data science
+I'm a student at the University of Notre Dame majoring in Global Affairs, with minors in Marketing and Data Science. I'm interested in the intersection of data, business, technology, and global issues, especially how data-driven insights can support better decisions.
 
-## Portfolio Update 3: Interactive Machine Learning App 
-- For this update, I created an interactive machine learning application using Python and Streamlit.Users can upload a CSV dataset or select a sample dataset, choose a target variable, train a Decision Tree model, adjust hyperparameters, and evaluate the model using performance metrics and visualizations.
+## Data Science Portfolio
 
-- **MLStreamlitApp Project Folder**: https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/MLStreamlitApp
-- **Live Streamlit App**: https://tran-data-science-portfolio-af9wyjpd5sg2ngj4gypecp.streamlit.app
+[Explore my Data Science Portfolio](https://github.com/dontrann/Tran-Data-Science-Portfolio)
 
-## Previous Portfolio Updates
-- **Portfolio Update 1**: https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/basic_streamlit_app
-- **Portfolio Update 2**: https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/TidyData-Project
-  
+| Project | What it demonstrates |
+|---|---|
+| [World Happiness Dashboard](https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/basic_streamlit_app) | Interactive data exploration with Streamlit and pandas |
+| [2008 Olympic Medalists](https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/TidyData-Project) | Tidy data, reshaping, pivot tables, and visualization |
+| [Supervised ML Explorer](https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/MLStreamlitApp) | Classification and regression using decision trees |
+| [Unsupervised ML Explorer](https://github.com/dontrann/Tran-Data-Science-Portfolio/tree/main/MLUnsupervisedApp) | K-means, hierarchical clustering, PCA, and interactive model diagnostics |
 
-## Technical Skills
-**Programming**: Python, Java. 
-**Data & Analytics**: RStudio, Microsoft Excel. 
-**Certification**: Microsoft Excel Certified. 
+[Live supervised app](https://tran-data-science-portfolio-af9wyjpd5sg2ngj4gypecp.streamlit.app) · Final app: `REPLACE_WITH_FINAL_STREAMLIT_URL`
 
-## Goals 
-- Strengthen my skills in Python and data science by applying them to real-world datasets and problems
-- Build a portfolio of projects that demonstrates my ability to analyze data, identify meaningful patterns, and communicate insights clearly
-- Develop experience with data visualization and interactive applications using tools such as Pandas, Seaborn, Plotly, and Streamlit
-- Gain hands-on experience with machine learning, predictive modeling, NLP, and large language models as I progress through my coursework
+## Skills and Interests
 
-## Contact Links
-- email: dtran2@nd.edu
-<!--
-**dontrann/dontrann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Python, Java, RStudio, Microsoft Excel (certified)
+- pandas, NumPy, Matplotlib, Seaborn, scikit-learn, and Streamlit
+- Data cleaning, exploratory analysis, visualization, predictive modeling, and unsupervised learning
+- Interested in responsible data science, NLP, and large language models
 
-Here are some ideas to get you started:
+## Contact
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Email me](mailto:dtran2@nd.edu)
